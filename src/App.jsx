@@ -1,9 +1,12 @@
 import React from 'react'
+import Background from './components/Background'
+import Foreground from './components/Foreground'
 
 const App = () => {
   return (
-    <div>
-      <h1>Hello</h1>
+    <div className='w-full h-screen bg-zinc-800 flex items-center justify-center'>
+    <Background/>
+    <Foreground/>
     </div>
   )
 }
