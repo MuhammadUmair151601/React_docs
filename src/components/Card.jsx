@@ -6,7 +6,7 @@ import {motion} from "framer-motion"
 
 const Card = ({data, reference}) => {
   return (
-    <motion.div drag dragConstraints={reference} className="relative h-72 w-60 rounded-[40px] bg-gray-400/50 text-white p-5 overflow-hidden flex-shrink-0">
+    <motion.div drag dragConstraints={reference} whileDrag={{scale:1.2}} className="relative h-72 w-60 rounded-[40px] bg-gray-400/50 text-white p-5 overflow-hidden flex-shrink-0">
       <FaFileAlt />
       <p className="mt-3 text-xs font-semibold leading-tight">
         {data.desc}
